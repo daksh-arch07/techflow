@@ -1,16 +1,63 @@
-# React + Vite
+# Techflow
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Techflow is a modern, responsive business website built using **React** and **Tailwind CSS**.  
+It represents a digital agency-style website designed to showcase services, client testimonials, and contact information in a clean and professional layout.
 
-Currently, two official plugins are available:
+This project was created as a **learning and portfolio project** to practice modern frontend development using industry-standard tools.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## React Compiler
+- Modern and clean UI design  
+- Fully responsive layout (mobile & desktop)  
+- Multi-section pages: Home, Services, About, Contact  
+- Smooth navigation and layout structure  
+- Reusable React components  
+- Ready for deployment on Vercel  
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+- **React** – Frontend library  
+- **Vite** – Fast development & build tool  
+- **Tailwind CSS** – Utility-first CSS framework  
+- **Lucide Icons** – Icon library  
+- **Git & GitHub** – Version control  
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Project Structure
+techflow/
+├── src/
+│ ├── App.jsx
+│ ├── main.jsx
+│ ├── index.css
+│ └── assets/
+├── public/
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
+
+## How to Run Locally
+
+```bash
+npm install
+npm run dev
+
+## Then open in your browser
+http://localhost:5173
+
+##  For Live Demo
+(Add Vercel link here once deployed)
+
+## What I Learned From This Project
+
+React component structure and JSX
+Tailwind CSS utility-based styling
+Project setup using Vite
+Git and GitHub workflow
+Basic frontend project deployment
+
+## 👤 Author
+
+Daksh Dhote
+GitHub: https://github.com/daksh-arch07
+
+⭐ If you find this project useful, feel free to star the repository!
